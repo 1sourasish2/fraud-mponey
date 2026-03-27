@@ -1,0 +1,19 @@
+# Data Manipulation
+pandas
+numpy
+
+# Machine Learning & Preprocessing
+scikit-learn
+xgboost
+imbalanced-learn
+
+# Visualization (for the Notebook)
+matplotlib
+seaborn
+
+# Model Deployment & Web App
+streamlit
+joblib
+
+# Optional but Recommended for Fraud Features
+category_encoders

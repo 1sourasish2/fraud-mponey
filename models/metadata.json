@@ -1,0 +1,1 @@
+{"features": ["transaction_amount", "transaction_type", "location", "device_id", "channel", "occupation", "transaction_duration", "login_attempts", "account_balance", "time_diff_hours", "hour", "day_of_week"], "categorical_features": ["transaction_type", "location", "device_id", "channel", "occupation"], "target": "is_fraud"}
